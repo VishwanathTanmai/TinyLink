@@ -1,0 +1,5 @@
+{
+  "name": "TinyLink",
+  "description": "A robust URL shortener dashboard with real-time analytics, click tracking, and link management.",
+  "requestFramePermissions": []
+}
